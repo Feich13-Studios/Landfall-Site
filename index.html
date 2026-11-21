@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Feich13 Studios — Indie Games for Android | LANDFALL, Main Squeeze &amp; Yes Boss</title>
+<title>Feich13 Studios — Indie Games for Android | LANDFALL, Main Squeeze, Yes Boss &amp; Sunday to Glory</title>
 
-<meta name="description" content="Feich13 Studios is a UK indie studio making simulation games for Android. Play LANDFALL, the hurricane simulator, and look out for Main Squeeze, the lemonade stand tycoon, and Yes Boss, the kebab shop tycoon. No ads, no micro-transactions.">
+<meta name="description" content="Feich13 Studios is a UK indie studio making simulation games for Android. Play LANDFALL, the hurricane simulator, and look out for Main Squeeze, the lemonade stand tycoon, Yes Boss, the kebab shop tycoon, and Sunday to Glory, the football management game. No ads, no micro-transactions.">
 <link rel="canonical" href="https://feich13-studios.github.io/Landfall-Site/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://feich13-studios.github.io/Landfall-Site/">
 <meta property="og:title" content="Feich13 Studios — Indie Games for Android">
-<meta property="og:description" content="Simulation games with no ads and no micro-transactions. LANDFALL is out now; Main Squeeze and Yes Boss are coming soon.">
+<meta property="og:description" content="Simulation games with no ads and no micro-transactions. LANDFALL is out now; Main Squeeze, Yes Boss and Sunday to Glory are coming soon.">
 <meta property="og:image" content="https://feich13-studios.github.io/Landfall-Site/assets/mainsqueeze/og.jpg">
 <meta property="og:site_name" content="Feich13 Studios">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Feich13 Studios — Indie Games for Android">
-<meta name="twitter:description" content="Simulation games with no ads and no micro-transactions. LANDFALL is out now; Main Squeeze and Yes Boss are coming soon.">
+<meta name="twitter:description" content="Simulation games with no ads and no micro-transactions. LANDFALL is out now; Main Squeeze, Yes Boss and Sunday to Glory are coming soon.">
 <meta name="twitter:image" content="https://feich13-studios.github.io/Landfall-Site/assets/mainsqueeze/og.jpg">
 
 <script type="application/ld+json">
@@ -37,7 +37,7 @@
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Rajdhani:wght@400;500;600;700&family=Baloo+2:wght@700;800&family=Bungee&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Rajdhani:wght@400;500;600;700&family=Baloo+2:wght@700;800&family=Bungee&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
   :root {
     --navy-deep: #050b14;
@@ -97,7 +97,7 @@
   .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 30px; }
   .section-head h2 { font-family: 'Russo One', sans-serif; font-size: 28px; color: #f2fbfa; letter-spacing: 0.02em; }
   .section-head span { font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); }
-  .games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .games { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
   @media (max-width: 1180px) { .games { grid-template-columns: 1fr 1fr; } }
   .game { position: relative; border-radius: 14px; overflow: hidden; min-height: 520px; display: flex; flex-direction: column; justify-content: flex-end; border: 1px solid var(--border); text-decoration: none; isolation: isolate; transition: transform .25s, box-shadow .25s; }
   .game:hover { transform: translateY(-4px); box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
@@ -142,6 +142,15 @@
   .game.yesboss p { color: #d6cdee; }
   .game.yesboss .primary { background: #c04cff; color: #fff; }
   .game.yesboss .ghost { border: 1px solid rgba(192,76,255,0.5); color: #f3eefc; background: rgba(13,8,25,0.5); }
+
+  .game.glory { border-color: rgba(217,165,33,0.45); }
+  .game.glory .art { background-image: url('assets/sundaytoglory/scene_pitch.jpg'); }
+  .game.glory .veil { background: linear-gradient(180deg, rgba(31,45,68,0) 0%, rgba(31,45,68,0.55) 50%, rgba(22,32,50,0.97) 100%); }
+  .game.glory .badge { color: #1f2d44; background: #d9a521; }
+  .game.glory h3 { font-family: 'Permanent Marker', 'Russo One', sans-serif; font-weight: 400; color: #fff; -webkit-text-stroke: 2px #1f2d44; paint-order: stroke fill; text-shadow: 0 4px 0 #1f2d44; }
+  .game.glory p { color: #f3ecdb; }
+  .game.glory .primary { background: #c8342b; color: #fff; }
+  .game.glory .ghost { border: 1px solid rgba(217,165,33,0.55); color: #f3ecdb; background: rgba(22,32,50,0.5); }
 
   /* ---- about */
   .about { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: start; }
@@ -267,6 +276,19 @@
           <div class="btns">
             <span class="btn primary">Explore Yes Boss</span>
             <span class="btn ghost" onclick="event.preventDefault(); location.href='yesboss.html#updates'">Get notified</span>
+          </div>
+        </div>
+      </a>
+      <a class="game glory" href="sundaytoglory.html">
+        <div class="art" role="img" aria-label="Sunday to Glory: a park pitch at sunset turning into a floodlit stadium"></div>
+        <div class="veil"></div>
+        <div class="body">
+          <div class="badge"><span class="pulse"></span> Coming soon</div>
+          <h3>Sunday to Glory</h3>
+          <p>A football management game. Found a Sunday league club and take it up eleven levels of the pyramid to the Premier Division and Europe.</p>
+          <div class="btns">
+            <span class="btn primary">Explore Sunday to Glory</span>
+            <span class="btn ghost" onclick="event.preventDefault(); location.href='sundaytoglory.html#updates'">Get notified</span>
           </div>
         </div>
       </a>

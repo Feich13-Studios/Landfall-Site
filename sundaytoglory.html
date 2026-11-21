@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunday to Glory: Football Boss · Feich13 Studios</title>
+<meta name="description" content="A football management game for Android. Found a Sunday league club and take it up 11 levels of the pyramid to the Premier Division and Europe. £1.29, no ads, no in-app purchases, fully offline.">
+<link rel="canonical" href="https://feich13-studios.github.io/Landfall-Site/sundaytoglory.html">
+<link rel="icon" type="image/png" href="assets/sundaytoglory/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://feich13-studios.github.io/Landfall-Site/sundaytoglory.html">
+<meta property="og:title" content="Sunday to Glory: Football Boss for Android">
+<meta property="og:description" content="Found a Sunday league club. Climb ten divisions. Win it all. Coming soon to Google Play.">
+<meta property="og:image" content="https://feich13-studios.github.io/Landfall-Site/assets/sundaytoglory/og.jpg">
+<meta property="og:site_name" content="Feich13 Studios">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sunday to Glory: Football Boss for Android">
+<meta name="twitter:description" content="Found a Sunday league club. Climb ten divisions. Win it all. Coming soon to Google Play.">
+<meta name="twitter:image" content="https://feich13-studios.github.io/Landfall-Site/assets/sundaytoglory/og.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Sunday to Glory: Football Boss",
+  "genre": ["Sports", "Simulation", "Football management"],
+  "gamePlatform": "Android",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Android",
+  "inLanguage": "en",
+  "description": "A football management game. Found a Sunday league club and take it up 11 levels of the football pyramid to the Premier Division and the Continental Champions Cup.",
+  "publisher": { "@type": "Organization", "name": "Feich13 Studios" },
+  "offers": { "@type": "Offer", "price": "1.29", "priceCurrency": "GBP" },
+  "image": "https://feich13-studios.github.io/Landfall-Site/assets/sundaytoglory/og.jpg"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Kalam:wght@400;700&family=Rajdhani:wght@500;700&family=Russo+One&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#efe6cf; --card:#fbf7ec; --ink:#1f2d44; --faint:#6b7280; --red:#c8342b; --green:#2f7d3a; --pitch:#3a8a45; --gold:#d9a521; --line:#d8ccb0; --teal:#2dd4c0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--paper); color:var(--ink); font-family:'Kalam', cursive; font-size:19px; line-height:1.55; }
+  a { color:var(--red); }
+  .marker { font-family:'Permanent Marker', cursive; font-weight:400; }
+
+  nav { position:sticky; top:0; z-index:50; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:14px 5vw; background:var(--ink); }
+  nav .brand { font-family:'Russo One', sans-serif; letter-spacing:.14em; font-size:13px; color:#c8d2e0; text-decoration:none; }
+  nav .links a { font-family:'Permanent Marker', cursive; color:#fff; text-decoration:none; margin-left:22px; font-size:17px; }
+  nav .links a.play { background:var(--red); padding:6px 14px; border-radius:8px; }
+
+  .hero { position:relative; min-height:min(86vh,760px); display:flex; align-items:flex-end; background:url('assets/sundaytoglory/hero.jpg') center/cover; isolation:isolate; }
+  .hero::after { content:''; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg, rgba(31,45,68,.6) 0%, rgba(31,45,68,.15) 60%, rgba(31,45,68,0) 100%), linear-gradient(180deg, rgba(31,45,68,0) 25%, rgba(31,45,68,.6) 62%, rgba(31,45,68,.94) 100%); }
+  .hero .in { width:100%; max-width:1180px; margin:0 auto; padding:0 5vw 56px; color:#fff; }
+  .badge { display:inline-block; font-family:'Rajdhani', sans-serif; font-weight:700; letter-spacing:.16em; text-transform:uppercase; font-size:13px; background:var(--gold); color:var(--ink); padding:6px 12px; border-radius:4px; margin-bottom:16px; }
+  .hero h1 { font-family:'Permanent Marker', cursive; font-weight:400; font-size:clamp(52px,9vw,118px); line-height:.95; -webkit-text-stroke:3px var(--ink); paint-order:stroke fill; text-shadow:0 6px 0 var(--ink); }
+  .hero h1 span { color:var(--gold); }
+  .hero .lede { font-size:clamp(19px,2.2vw,24px); max-width:40ch; margin:16px 0 24px; color:#fff6e4; }
+  .cta-row { display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
+  .cta { display:inline-block; font-family:'Permanent Marker', cursive; font-size:21px; text-decoration:none; padding:14px 26px; border-radius:12px; border:3px solid var(--ink); box-shadow:0 5px 0 var(--ink); transition:transform .15s; }
+  .cta:hover { transform:translateY(-2px); }
+  .cta.primary { background:var(--red); color:#fff; }
+  .cta.ghost { background:var(--card); color:var(--ink); }
+  .pills { display:flex; gap:10px; flex-wrap:wrap; margin-top:22px; }
+  .pill { font-family:'Rajdhani', sans-serif; font-weight:700; font-size:15px; letter-spacing:.04em; padding:6px 12px; border-radius:999px; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.35); color:#fff; }
+
+  .section { max-width:1180px; margin:0 auto; padding:80px 5vw 20px; }
+  .section-head { margin-bottom:30px; }
+  .section-head h2 { font-family:'Permanent Marker', cursive; font-weight:400; font-size:clamp(32px,4.6vw,50px); color:var(--red); line-height:1.05; }
+  .section-head p { color:var(--faint); font-size:20px; margin-top:6px; max-width:60ch; }
+
+  .features { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .feature { background:var(--card); border:2px solid var(--line); border-radius:18px; padding:24px 24px 22px; box-shadow:0 4px 0 var(--line); }
+  .feature .num { display:inline-grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--ink); color:#fff; font-family:'Permanent Marker', cursive; font-size:20px; margin-bottom:12px; }
+  .feature h3 { font-family:'Permanent Marker', cursive; font-weight:400; font-size:25px; line-height:1.1; margin-bottom:8px; }
+  .feature p { font-size:18px; line-height:1.5; color:#34425a; }
+
+  .pyramid { display:grid; gap:8px; justify-items:center; }
+  .pyramid div { font-family:'Rajdhani', sans-serif; font-weight:700; color:#fff; border-radius:8px; padding:9px 14px; text-align:center; font-size:16px; letter-spacing:.02em; }
+  .pyramid .note { background:none; color:var(--faint); font-family:'Kalam', cursive; font-weight:400; font-size:18px; }
+
+  .gallery { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+  .gallery img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:14px; border:3px solid var(--ink); cursor:zoom-in; background:var(--ink); display:block; }
+  #shots[hidden] { display:none; }
+  .lightbox { position:fixed; inset:0; z-index:200; background:rgba(15,20,32,.92); display:none; place-items:center; padding:4vw; cursor:zoom-out; }
+  .lightbox.on { display:grid; }
+  .lightbox img { max-width:100%; max-height:92vh; border-radius:12px; }
+
+  .price { display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center; background:var(--ink); color:#fff; border-radius:22px; padding:44px; }
+  .price .big { font-family:'Permanent Marker', cursive; font-size:clamp(64px,9vw,110px); color:var(--gold); line-height:1; }
+  .price h2 { font-family:'Permanent Marker', cursive; font-weight:400; font-size:clamp(28px,3.6vw,40px); margin-bottom:12px; }
+  .price ul { list-style:none; display:grid; gap:8px; font-size:19px; color:#e8ecf3; }
+  .price li::before { content:'✓  '; color:var(--gold); font-weight:700; }
+
+  .signup-wrap { text-align:center; padding-bottom:80px; }
+  .signup-wrap .section-head p { margin:6px auto 0; }
+  .signup { display:flex; max-width:480px; margin:22px auto 0; border:3px solid var(--ink); border-radius:14px; overflow:hidden; background:#fff; position:relative; box-shadow:0 5px 0 var(--ink); }
+  .signup input { flex:1; min-width:0; border:none; padding:16px 18px; font-family:'Kalam', cursive; font-size:18px; outline:none; color:var(--ink); }
+  .signup button { background:var(--red); border:none; border-left:3px solid var(--ink); padding:0 22px; font-family:'Permanent Marker', cursive; font-size:18px; color:#fff; cursor:pointer; }
+  .signup-note { margin-top:12px; color:var(--faint); font-size:16px; }
+
+  .when-live { display:none !important; }
+  body.live .when-live { display:revert !important; }
+  body.live .when-soon { display:none !important; }
+
+  footer { background:var(--ink); padding:30px 5vw; display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
+  footer .fbrand { font-family:'Russo One', sans-serif; font-size:12px; letter-spacing:.14em; color:#8b97aa; }
+  footer .fsocial a { font-family:'Rajdhani', sans-serif; font-weight:500; text-decoration:none; color:#aab5c6; font-size:15px; margin-left:18px; }
+  footer .fsocial a:hover { color:#fff; }
+
+  .consent-banner { position:fixed; left:0; right:0; bottom:0; z-index:999; background:#0a1420; border-top:1px solid rgba(45,212,192,0.18); padding:18px 5vw; display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap; box-shadow:0 -12px 40px rgba(0,0,0,0.5); }
+  .consent-banner p { font-family:'Rajdhani', sans-serif; font-size:15px; color:#a9c2ca; max-width:62ch; margin:0; }
+  .consent-banner a { color:var(--teal); text-decoration:underline; }
+  .consent-actions { display:flex; gap:10px; flex-shrink:0; }
+  .consent-actions button { font-family:'Rajdhani', sans-serif; font-weight:700; font-size:14px; letter-spacing:0.05em; text-transform:uppercase; padding:11px 20px; border-radius:4px; cursor:pointer; border:1px solid rgba(45,212,192,0.18); }
+  .consent-accept { background:var(--teal); color:#04211d; border:none !important; }
+  .consent-decline { background:transparent; color:#5a7480; }
+
+  @media (max-width:980px) { .features { grid-template-columns:1fr 1fr; } }
+  @media (max-width:700px) {
+    .features, .gallery, .price { grid-template-columns:1fr; }
+    .price { padding:30px 24px; }
+    nav .links a:not(.play) { display:none; }
+    .consent-banner { flex-direction:column; align-items:stretch; text-align:center; }
+    .consent-actions { justify-content:center; }
+  }
+</style>
+</head>
+<body>
+  <div class="consent-banner" id="consentBanner" style="display: none;">
+    <p>This site uses Google Analytics and Mailchimp tracking to understand visitor traffic and support our email signup. No personal data is collected — see our <a href="privacy-sundaytoglory.html">Privacy Policy</a> for details.</p>
+    <div class="consent-actions">
+      <button class="consent-decline" onclick="handleConsent(false)">Decline</button>
+      <button class="consent-accept" onclick="handleConsent(true)">Accept</button>
+    </div>
+  </div>
+
+  <nav>
+    <a class="brand" href="index.html">FEICH13 STUDIOS</a>
+    <div class="links">
+      <a href="#features">Features</a>
+      <a href="#climb">The climb</a>
+      <a href="#shots" id="navShots" hidden>Screenshots</a>
+      <a class="play when-soon" href="#updates">Get notified</a>
+      <a class="play when-live play-link" href="#">Google Play</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="in">
+      <div class="badge when-soon">Coming soon to Google Play</div>
+      <div class="badge when-live">Out now on Google Play</div>
+      <h1>Sunday <span>to</span><br>Glory</h1>
+      <p class="lede">Every great club started somewhere. Yours starts on a sloping park pitch with a kit bag that smells of last week. Found it, pick the team, play in it yourself and take it all the way to the top.</p>
+      <div class="cta-row">
+        <a class="cta primary when-soon" href="#updates">Tell me when it launches</a>
+        <a class="cta primary when-live play-link" href="#">Get it on Google Play</a>
+        <a class="cta ghost" href="#features">What's inside</a>
+      </div>
+      <div class="pills">
+        <span class="pill">£1.29, buy it once</span><span class="pill">No ads</span><span class="pill">No in-app purchases</span><span class="pill">Plays offline</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="features">
+    <div class="section-head">
+      <h2>How you'll play</h2>
+      <p>A proper football management game, built for your phone and for the long climb.</p>
+    </div>
+    <div class="features">
+      <div class="feature"><span class="num">1</span><h3>Found your club</h3><p>Pick one of 43 counties, name your club, choose the kit and start at the bottom of the local Sunday league.</p></div>
+      <div class="feature"><span class="num">2</span><h3>Player-manager</h3><p>You pick the team and you're in it, until your legs say otherwise. Then it's the dugout full-time.</p></div>
+      <div class="feature"><span class="num">3</span><h3>Every minute, your call</h3><p>Watch live on a 2D pitch with commentary, or take a quick result. Change shape, make subs, shout from the touchline, give the half-time talk.</p></div>
+      <div class="feature"><span class="num">4</span><h3>Tactics that matter</h3><p>Formations, player roles, team and opposition instructions, set pieces, and an assistant's briefing before every game.</p></div>
+      <div class="feature"><span class="num">5</span><h3>A living transfer market</h3><p>Scouts only know what they've seen. Haggle over fees, sell-ons and instalments, and watch the big names move between other clubs each window.</p></div>
+      <div class="feature"><span class="num">6</span><h3>Build a club</h3><p>Staff, training, ground grading, a new stadium, a women's team, an academy and an under-21 side. Owners with demands and fans who fill the ground, or don't.</p></div>
+      <div class="feature"><span class="num">7</span><h3>The dressing room</h3><p>Personalities, leaders, cliques and promises to keep. Rival managers, mind games and press conferences.</p></div>
+      <div class="feature"><span class="num">8</span><h3>Cups and Europe</h3><p>Cup runs from the early qualifying rounds to the final, then European nights in three continental competitions.</p></div>
+      <div class="feature"><span class="num">9</span><h3>Club and country</h3><p>Nations come calling when you're flying: manage one alongside your club, go full-time, or take a job abroad and come home to a giant.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="climb">
+    <div class="section-head">
+      <h2>Eleven levels to the top</h2>
+      <p>101 divisions and nearly 2,000 clubs with full squads. Win it on the pitch, then make sure the ground is good enough to go up.</p>
+    </div>
+    <div class="pyramid">
+      <div style="width:min(30%,320px);background:#d9a521;color:#1f2d44">Premier Division</div>
+      <div style="width:min(38%,420px);background:#c8342b">First, Second and Third Divisions</div>
+      <div style="width:min(48%,540px);background:#2b5c9e">National Division</div>
+      <div style="width:min(60%,680px);background:#2f7d3a">Step 2: National Division North and South</div>
+      <div style="width:min(76%,860px);background:#3a8a45">Steps 3 and 4: the regional leagues</div>
+      <div style="width:min(94%,1060px);background:#1f2d44">Steps 5 to 7: county leagues. You start at the bottom</div>
+      <div class="note">Then the Continental Champions Cup. Can you win the treble?</div>
+    </div>
+  </section>
+
+  <section class="section" id="shots" hidden>
+    <div class="section-head"><h2>Screenshots</h2><p>Tap one to see it bigger.</p></div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section class="section">
+    <div class="price">
+      <div>
+        <div class="big">£1.29</div>
+        <p style="color:#c8d2e0;font-size:20px;margin-top:8px">Pay once. That's it, for good.</p>
+      </div>
+      <div>
+        <h2>The whole game, no catches</h2>
+        <ul>
+          <li>No ads, ever</li>
+          <li>No in-app purchases or energy timers</li>
+          <li>Plays fully offline</li>
+          <li>Three save slots, play at your own pace</li>
+          <li>Careers backed up with your phone's Google backup</li>
+          <li>58 achievements to chase</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section signup-wrap" id="updates">
+    <div class="section-head" style="margin-bottom:0">
+      <h2 class="when-soon">Be there for kick-off</h2><h2 class="when-live">Stay in the loop</h2>
+      <p class="when-soon">Get one email when Sunday to Glory lands on Google Play, plus the occasional studio update.</p><p class="when-live">Updates and news from the studio. Occasional emails only.</p>
+    </div>
+    <form class="signup" id="notify"
+          action="https://github.us9.list-manage.com/subscribe/post?u=321c56d5183788fe9b9946ff5&id=3155be67f6"
+          method="post" target="mc-hidden-iframe" onsubmit="handleMailchimpSubmit()">
+      <input type="email" name="EMAIL" id="notifyEmail" placeholder="you@email.com" required>
+      <div style="position: absolute; left: -5000px;" aria-hidden="true">
+        <input type="text" name="b_321c56d5183788fe9b9946ff5_3155be67f6" tabindex="-1" value="">
+      </div>
+      <button type="submit" id="notifyBtn">Notify me</button>
+    </form>
+    <iframe name="mc-hidden-iframe" style="display:none;" title="mailchimp-submit"></iframe>
+    <div class="signup-note" id="notifyNote">No spam. Unsubscribe any time.</div>
+  </section>
+
+  <div class="lightbox" id="lightbox"><img src="" alt=""></div>
+
+  <footer>
+    <div class="fbrand">FEICH13 STUDIOS © 2026</div>
+    <div class="fsocial">
+      <a href="index.html">Studio</a>
+      <a href="landfall.html">LANDFALL</a>
+      <a href="mainsqueeze.html">Main Squeeze</a>
+      <a href="yesboss.html">Yes Boss</a>
+      <a href="https://www.tiktok.com/@feich13studios" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.instagram.com/feich13studios" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://x.com/feich13studios" target="_blank" rel="noopener">X</a>
+      <a href="https://www.youtube.com/@feich13studios" target="_blank" rel="noopener">YouTube</a>
+      <a href="privacy-sundaytoglory.html">Privacy Policy</a>
+    </div>
+  </footer>
+
+<script>
+  // ---- Launch switch: when the game is live on Google Play, set PLAY_LIVE to true.
+  const PLAY_LIVE = false;
+  const PLAY_URL = 'https://play.google.com/store/apps/details?id=feich13.sundaytoglory';
+  if (PLAY_LIVE) {
+    document.body.classList.add('live');
+    document.querySelectorAll('.play-link').forEach(a => { a.href = PLAY_URL; a.target = '_blank'; a.rel = 'noopener'; });
+  }
+
+  // ---- Screenshots: drop shot1.jpg to shot8.jpg into assets/sundaytoglory/screenshots/.
+  // Only the ones that exist are shown; with none there, the section and its menu link stay hidden.
+  const SHOT_CAPTIONS = ['The hub: next match, the table and the board', 'A live match on the 2D pitch', 'A player and his ten-star ratings', 'Tactics, roles and instructions', 'The pyramid: every promotion so far', 'A big European night', 'Building the club: stadium, academy and women\'s team', 'Achievements'];
+  const gallery = document.getElementById('gallery'), lb = document.getElementById('lightbox');
+  SHOT_CAPTIONS.forEach((cap, i) => {
+    const img = new Image(); img.alt = cap; img.loading = 'lazy';
+    img.onload = () => {
+      gallery.appendChild(img);
+      [...gallery.children].sort((a, b) => a.dataset.i - b.dataset.i).forEach(n => gallery.appendChild(n));
+      document.getElementById('shots').hidden = false; document.getElementById('navShots').hidden = false;
+    };
+    img.dataset.i = i; img.src = `assets/sundaytoglory/screenshots/shot${i + 1}.jpg`;
+    img.addEventListener('click', () => { lb.querySelector('img').src = img.src; lb.querySelector('img').alt = img.alt; lb.classList.add('on'); });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('on'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+
+  function handleMailchimpSubmit() {
+    const btn = document.getElementById('notifyBtn');
+    const note = document.getElementById('notifyNote');
+    btn.textContent = 'Signing...';
+    btn.disabled = true;
+    setTimeout(() => {
+      document.getElementById('notify').style.display = 'none';
+      note.textContent = "You're on the teamsheet! We'll email you the day Sunday to Glory launches.";
+      note.style.color = '#2f7d3a';
+    }, 900);
+    return true;
+  }
+
+  const GA_MEASUREMENT_ID = 'G-YW4GQY24EQ';
+  const CONSENT_KEY = 'landfall_cookie_consent';
+  function loadGoogleAnalytics() {
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+    document.head.appendChild(script);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', GA_MEASUREMENT_ID);
+  }
+  function loadMailchimpTracking() {
+    (function(c,h,i,m,p){
+      m=c.createElement(h), p=c.getElementsByTagName(h)[0];
+      m.async=1; m.src=i;
+      p.parentNode.insertBefore(m,p);
+    })(document,"script","https://chimpstatic.com/mcjs-connected/js/users/321c56d5183788fe9b9946ff5/0672e0c9b27ea75571ab60e39.js");
+  }
+  function loadAllTracking() { loadGoogleAnalytics(); loadMailchimpTracking(); }
+  function handleConsent(accepted) {
+    localStorage.setItem(CONSENT_KEY, accepted ? 'accepted' : 'declined');
+    document.getElementById('consentBanner').style.display = 'none';
+    if (accepted) loadAllTracking();
+  }
+  (function initConsent() {
+    const stored = localStorage.getItem(CONSENT_KEY);
+    if (stored === 'accepted') loadAllTracking();
+    else if (stored !== 'declined') document.getElementById('consentBanner').style.display = 'flex';
+  })();
+</script>
+</body>
+</html>
