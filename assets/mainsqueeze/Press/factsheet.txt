@@ -10,8 +10,8 @@ Languages:   English, French, Spanish, Portuguese, Arabic, Italian, German, Chin
 Engine:      Unity
 
 Google Play: https://play.google.com/store/apps/details?id=feich13.mainsqueeze
-Website:     https://feich13-studios.github.io/Landfall-Site/mainsqueeze.html
-Press kit:   https://feich13-studios.github.io/Landfall-Site/presskit-mainsqueeze.html
+Website:     https://feich13studios.com/mainsqueeze.html
+Press kit:   https://feich13studios.com/presskit-mainsqueeze.html
 Contact:     feich13studios@gmail.com (review codes available)
 
 SHORT DESCRIPTION
