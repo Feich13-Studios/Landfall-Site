@@ -1,0 +1,28 @@
+MAIN SQUEEZE: FACTSHEET
+
+Developer:   Feich13 Studios (solo developer, United Kingdom)
+Platform:    Android (Google Play)
+Price:       £0.99 (local pricing elsewhere). Pay once: no ads, no in-app purchases
+Genre:       Tycoon / business simulation
+Players:     Single player, plays offline
+Rating:      PEGI 3
+Languages:   English, French, Spanish, Portuguese, Arabic, Italian, German, Chinese, Japanese
+Engine:      Unity
+
+Google Play: https://play.google.com/store/apps/details?id=feich13.mainsqueeze
+Website:     https://feich13-studios.github.io/Landfall-Site/mainsqueeze.html
+Press kit:   https://feich13-studios.github.io/Landfall-Site/presskit-mainsqueeze.html
+Contact:     feich13studios@gmail.com (review codes available)
+
+SHORT DESCRIPTION
+Main Squeeze is a pay-once lemonade stand tycoon for Android. Plan each morning, serve a live queue, and grow from a cardboard box in the backyard to a global lemonade brand. No ads, no in-app purchases.
+
+IN THIS PACK
+logo/     game logo, app icon, Zesty the lemon mascot, studio logo (transparent PNGs)
+art/      key art (1920x1080), stand line-up, 1024x500 banner
+screens/  8 screenshots, 1920x1080
+MainSqueeze_Trailer_16x9.mp4   landscape trailer (1920x1080, 29 s)
+MainSqueeze_Reel_9x16.mp4      vertical reel (1080x1920, 29 s)
+press_release.txt
+
+All assets may be used freely in coverage of Main Squeeze. You're welcome to monetise videos of the game.
