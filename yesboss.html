@@ -43,6 +43,8 @@
   .card p { margin:0; color:var(--soft); font-size:15px; }
   .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; }
   .shots img { width:100%; border-radius:16px; display:block; }
+  .trailer { border-radius:18px; overflow:hidden; box-shadow:0 0 0 3px rgba(192,76,255,.6), 0 20px 60px rgba(0,0,0,.6); background:#000; }
+  .trailer video { width:100%; display:block; }
   .facts { display:flex; flex-wrap:wrap; gap:12px; }
   .fact { background:var(--panel); border-radius:14px; padding:10px 16px; color:var(--soft); font-weight:600; }
   /* music player: only shown when assets/yesboss/music/theme.mp3 exists */
@@ -98,6 +100,11 @@
     <div class="card"><h3>Build an empire</h3><p>Nine UK cities, a festival pitch, a stadium van, a seaside kiosk and an airport unit. Then franchise across the country.</p></div>
     <div class="card"><h3>Sell up, go again</h3><p>Cash in your empire for legacy stars and start a new one in a different city, with bigger perks each time.</p></div>
   </div>
+</section>
+
+<section id="trailer" hidden>
+  <h2>Watch the trailer</h2>
+  <div class="trailer"><video id="trailerVideo" controls preload="none" playsinline poster="assets/yesboss/shot1.jpg" aria-label="Yes Boss trailer"></video></div>
 </section>
 
 <section>
@@ -160,6 +167,15 @@
     var b = document.getElementById('notifyBtn'); b.textContent = 'Sending...'; b.disabled = true;
     setTimeout(function () { document.getElementById('notify').style.display = 'none'; var n = document.getElementById('notifyNote'); n.textContent = "You're on the list, boss. We'll email you the day it opens."; n.style.color = '#FF8A1F'; }, 900);
   }
+  // The trailer section appears once assets/yesboss/trailer.mp4 is in the repo
+  (function () {
+    var src = "assets/yesboss/trailer.mp4";
+    fetch(src, { method: "HEAD" }).then(function (r) {
+      if (!r.ok) return;
+      document.getElementById("trailerVideo").src = src;
+      document.getElementById("trailer").hidden = false;
+    }).catch(function () {});
+  })();
   // The theme button appears only once you've put the song at assets/yesboss/music/theme.mp3
   (function () {
     var src = "assets/yesboss/music/theme.mp3";
