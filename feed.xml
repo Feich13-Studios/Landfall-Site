@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Feich13 Studios news</title>
+  <link>https://feich13studios.com/news.html</link>
+  <description>Launches, updates and behind-the-scenes news from Feich13 Studios.</description>
+  <language>en-gb</language>
+  <item>
+    <title>A new home for the studio: feich13studios.com</title>
+    <link>https://feich13studios.com/news/new-website.html</link>
+    <guid>https://feich13studios.com/news/new-website.html</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <description>The studio website has moved to its own domain, with new About, News and Press pages.</description>
+  </item>
+  <item>
+    <title>What&#x27;s next: Yes Boss and Sunday to Glory</title>
+    <link>https://feich13studios.com/news/coming-next.html</link>
+    <guid>https://feich13studios.com/news/coming-next.html</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Two more games are on the way: a late-night kebab shop tycoon and a football management game from Sunday league to Europe.</description>
+  </item>
+  <item>
+    <title>Main Squeeze is out now on Google Play</title>
+    <link>https://feich13studios.com/news/main-squeeze-out-now.html</link>
+    <guid>https://feich13studios.com/news/main-squeeze-out-now.html</guid>
+    <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+    <description>The lemonade stand tycoon is live. Start with a cardboard box in the backyard and build a global lemonade brand.</description>
+  </item>
+</channel>
+</rss>
