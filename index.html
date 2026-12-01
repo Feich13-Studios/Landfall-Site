@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Feich13 Studios — Indie Games for Android | LANDFALL, Main Squeeze, Yes Boss &amp; Sunday to Glory</title>
 
-<meta name="description" content="Feich13 Studios is a UK indie studio making simulation games for Android. Play LANDFALL, the hurricane simulator, and look out for Main Squeeze, the lemonade stand tycoon, Yes Boss, the kebab shop tycoon, and Sunday to Glory, the football management game. No ads, no micro-transactions.">
+<meta name="description" content="Feich13 Studios is a UK indie studio making simulation games for Android. Play LANDFALL, the hurricane simulator, and Main Squeeze, the lemonade stand tycoon. Yes Boss, the kebab shop tycoon, and Sunday to Glory, the football management game, are coming soon. No ads, no micro-transactions.">
 <link rel="canonical" href="https://feich13studios.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://feich13studios.com/">
 <meta property="og:title" content="Feich13 Studios — Indie Games for Android">
-<meta property="og:description" content="Simulation games with no ads and no micro-transactions. LANDFALL is out now; Main Squeeze, Yes Boss and Sunday to Glory are coming soon.">
+<meta property="og:description" content="Simulation games with no ads and no micro-transactions. LANDFALL and Main Squeeze are out now; Yes Boss and Sunday to Glory are coming soon.">
 <meta property="og:image" content="https://feich13studios.com/assets/mainsqueeze/og.jpg">
 <meta property="og:site_name" content="Feich13 Studios">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Feich13 Studios — Indie Games for Android">
-<meta name="twitter:description" content="Simulation games with no ads and no micro-transactions. LANDFALL is out now; Main Squeeze, Yes Boss and Sunday to Glory are coming soon.">
+<meta name="twitter:description" content="Simulation games with no ads and no micro-transactions. LANDFALL and Main Squeeze are out now; Yes Boss and Sunday to Glory are coming soon.">
 <meta name="twitter:image" content="https://feich13studios.com/assets/mainsqueeze/og.jpg">
 
 <script type="application/ld+json">
@@ -124,7 +124,7 @@
 
   .game.squeeze { border-color: rgba(255,217,59,0.35); }
   .game.squeeze .art { background-image: url('assets/mainsqueeze/scene_backyard.jpg'); }
-  .game.squeeze .veil { background: linear-gradient(180deg, rgba(58,38,24,0) 0%, rgba(58,38,24,0.55) 50%, rgba(43,28,17,0.96) 100%); }
+  .game.squeeze .veil { background: linear-gradient(180deg, rgba(58,38,24,0) 0%, rgba(58,38,24,0.25) 30%, rgba(43,28,17,0.85) 55%, rgba(43,28,17,0.97) 100%); }
   .game.squeeze .badge { color: #3a2618; background: var(--lemon); }
   .game.squeeze h3 { font-family: 'Baloo 2', sans-serif; font-weight: 800; color: var(--lemon); -webkit-text-stroke: 2px #3a2618; paint-order: stroke fill; text-shadow: 0 4px 0 #3a2618; }
   .game.squeeze p { color: #fff6dc; }
@@ -136,7 +136,7 @@
 
   .game.yesboss { border-color: rgba(192,76,255,0.4); }
   .game.yesboss .art { background-image: url('assets/yesboss/scene_highstreet.jpg'); }
-  .game.yesboss .veil { background: linear-gradient(180deg, rgba(13,8,25,0.05) 0%, rgba(13,8,25,0.6) 50%, rgba(13,8,25,0.97) 100%); }
+  .game.yesboss .veil { background: linear-gradient(180deg, rgba(13,8,25,0.05) 0%, rgba(13,8,25,0.3) 30%, rgba(13,8,25,0.86) 55%, rgba(13,8,25,0.97) 100%); }
   .game.yesboss .badge { color: #ff8a1f; border: 1px solid rgba(255,138,31,0.45); background: rgba(255,138,31,0.12); }
   .game.yesboss h3 { font-family: 'Bungee', 'Russo One', sans-serif; font-weight: 400; color: #fff; text-shadow: 0 0 14px #c04cff, 0 0 34px rgba(192,76,255,0.6); }
   .game.yesboss p { color: #d6cdee; }
@@ -145,7 +145,7 @@
 
   .game.glory { border-color: rgba(217,165,33,0.45); }
   .game.glory .art { background-image: url('assets/sundaytoglory/scene_pitch.jpg'); }
-  .game.glory .veil { background: linear-gradient(180deg, rgba(31,45,68,0) 0%, rgba(31,45,68,0.55) 50%, rgba(22,32,50,0.97) 100%); }
+  .game.glory .veil { background: linear-gradient(180deg, rgba(31,45,68,0) 0%, rgba(31,45,68,0.3) 30%, rgba(22,32,50,0.86) 55%, rgba(22,32,50,0.97) 100%); }
   .game.glory .badge { color: #1f2d44; background: #d9a521; }
   .game.glory h3 { font-family: 'Permanent Marker', 'Russo One', sans-serif; font-weight: 400; color: #fff; -webkit-text-stroke: 2px #1f2d44; paint-order: stroke fill; text-shadow: 0 4px 0 #1f2d44; }
   .game.glory p { color: #f3ecdb; }
@@ -193,6 +193,13 @@
     .game.squeeze .mascot { width: 84px; }
   }
   @media (max-width: 640px) {
+    .topbar { padding: 16px 5vw; gap: 12px; }
+    .topbar .brand { white-space: nowrap; }
+    .topbar nav { display: flex; gap: 14px; }
+    .topbar nav a { margin-left: 0; font-size: 12px; letter-spacing: 0.04em; }
+    .signup { flex-direction: column; }
+    .signup input { min-width: 0; text-align: center; }
+    .signup button { padding: 14px 0; }
     .consent-banner { flex-direction: column; align-items: stretch; text-align: center; }
     .consent-actions { justify-content: center; }
     .section-head { flex-direction: column; gap: 6px; }
@@ -257,12 +264,12 @@
         <div class="veil"></div>
         <img class="mascot" src="assets/mainsqueeze/mascot.png" alt="" width="120" height="120">
         <div class="body">
-          <div class="badge"><span class="pulse"></span> Coming soon</div>
+          <div class="badge"><span class="pulse"></span> Available now</div>
           <h3>Main Squeeze</h3>
           <p>A lemonade stand tycoon game. Read the weather, perfect your recipe and grow from a cardboard box in the backyard to a global lemonade empire.</p>
           <div class="btns">
             <span class="btn primary">Explore Main Squeeze</span>
-            <span class="btn ghost" onclick="event.preventDefault(); location.href='mainsqueeze.html#updates'">Get notified</span>
+            <span class="btn ghost" onclick="event.preventDefault(); window.open('https://play.google.com/store/apps/details?id=feich13.mainsqueeze','_blank','noopener')">Google Play ↗</span>
           </div>
         </div>
       </a>
@@ -311,7 +318,7 @@
         <div class="fact"><span class="k">Based in</span><span class="v">United Kingdom</span></div>
         <div class="fact"><span class="k">Platform</span><span class="v">Android</span></div>
         <div class="fact"><span class="k">Engine</span><span class="v">Unity</span></div>
-        <div class="fact"><span class="k">Games</span><span class="v">3</span></div>
+        <div class="fact"><span class="k">Games</span><span class="v">2 out now, 2 coming soon</span></div>
         <div class="fact"><span class="k">Business model</span><span class="v">Pay once</span></div>
         <div class="fact"><span class="k">Contact</span><span class="v"><a href="mailto:feich13studios@gmail.com" style="text-decoration:none">feich13studios@gmail.com</a></span></div>
       </div>

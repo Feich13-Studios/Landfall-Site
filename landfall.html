@@ -483,6 +483,10 @@
   .consent-decline:hover { color: var(--ice); border-color: var(--teal); }
 
   @media (max-width: 640px) {
+    .topbar { gap: 12px; }
+    .topbar .brand { white-space: nowrap; }
+    .topbar nav a { margin-left: 14px; font-size: 12px; white-space: nowrap; }
+    .topbar nav a[href="#features"] { display: none; }
     .consent-banner { flex-direction: column; align-items: stretch; text-align: center; }
     .consent-actions { justify-content: center; }
   }
@@ -685,6 +689,7 @@
   }
 
   function loadAllTracking() {
+    const px = new Image(); px.src = 'https://tracker.metricool.com/c3po.jpg?hash=612402a5cc562f1e63303d74453e1abc';
     loadGoogleAnalytics();
     loadMailchimpTracking();
   }
@@ -707,7 +712,7 @@
   })();
 </script>
 
-<img src="https://tracker.metricool.com/c3po.jpg?hash=612402a5cc562f1e63303d74453e1abc" style="display:none;" alt=""/>
+
 
 </body>
 </html>

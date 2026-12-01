@@ -190,7 +190,12 @@
     .stages, .features, .gallery { grid-template-columns: 1fr; }
     .promise { grid-template-columns: 1fr; }
     .promise img { width: 120px; }
-    .topbar nav a { margin-left: 14px; }
+    .topbar { gap: 12px; }
+    .topbar .brand { white-space: nowrap; }
+    .topbar nav a { margin-left: 14px; font-size: 12px; white-space: nowrap; }
+    .topbar nav { display: flex; align-items: center; }
+    .topbar nav a[href="#features"], .topbar nav a[href="#screens"] { display: none; }
+    .splash { padding: 26px 5vw 22px; }
     footer .fsocial a { margin: 0 14px 0 0; }
     .consent-banner { flex-direction: column; align-items: stretch; text-align: center; }
     .consent-actions { justify-content: center; }
