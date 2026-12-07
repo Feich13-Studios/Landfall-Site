@@ -1,0 +1,45 @@
+Sunday to Glory - Factsheet
+========================================
+Developer: Feich13 Studios (solo developer)
+Based in: United Kingdom
+Status: In development; testers wanted
+Release: To be announced
+Platform: Android (Google Play), landscape
+Price: £1.29, pay once
+Model: No ads, no in-app purchases
+Genre: Football management
+Players: Single player, plays offline
+Engine: Unity
+Website: https://feich13studios.com/sundaytoglory.html
+Press kit: https://feich13studios.com/presskit-sundaytoglory.html
+Contact: feich13studios@gmail.com
+
+Short description
+----------------------------------------
+Sunday to Glory is a pay-once football management game for Android. Found a Sunday league club, play in it yourself as player-manager, and climb eleven levels of the pyramid to the top flight and Europe. No ads, no in-app purchases.
+
+About the game
+----------------------------------------
+Every great club started somewhere. In Sunday to Glory, yours starts on a sloping park pitch with a kit bag that smells of last week. Pick one of 43 counties, name your club, choose the kit and start at the bottom of the local Sunday league.
+
+You pick the team and you're in it, as player-manager, until your legs say otherwise. The squad group chat fills up with excuses on a Sunday morning, the local rivals are just down the road, and nobody's quite sure who has the nets.
+
+Win it on the pitch, then make sure the ground is good enough to go up. Climb from the county leagues through the regional divisions and the National Division to the Premier Division: 101 divisions and nearly 2,000 clubs with full squads, then European nights in three continental competitions.
+
+Matches play out on a 2D pitch with commentary, or as a quick result. Change shape, make subs, give the half-time talk. Around that sit tactics, player roles, a transfer market where scouts only know what they've seen, staff, training, an academy, a women's team, owners with demands, and press conferences.
+
+Sunday to Glory will be a one-off purchase with no ads, no in-app purchases and no energy timers, and it plays offline. All clubs and players are fictional.
+
+Key features
+----------------------------------------
+- Found your own club in one of 43 counties and start at the bottom of Sunday league
+- Player-manager: pick the team and play in it until your legs give out
+- Eleven levels, 101 divisions and nearly 2,000 clubs, plus cups and three continental competitions
+- Ground grading: win promotion on the pitch and earn it off it
+- Live 2D matches with commentary, or a quick result
+- Tactics, roles, set pieces, transfers, staff, academy, women's team and international jobs
+- 58 achievements, three save slots, plays fully offline
+
+About Feich13 Studios
+----------------------------------------
+Feich13 Studios is a one-person independent studio in the UK, making simulation and management games for Android in the evenings and at weekends. Every game starts with a real system that's fun to push around: the meteorology behind LANDFALL, the economics of a lemonade stand in Main Squeeze, the 2am rush in Yes Boss and the English football pyramid in Sunday to Glory. Every Feich13 game is a single purchase, with no ads, no energy timers and no shops inside the game.

@@ -1,0 +1,46 @@
+Yes Boss - Factsheet
+========================================
+Developer: Feich13 Studios (solo developer)
+Based in: United Kingdom
+Release: Out now (December 2026)
+Platform: Android (Google Play), landscape
+Price: 89p + tax (local pricing elsewhere)
+Model: Pay once: no ads, no in-app purchases
+Genre: Tycoon / management simulation
+Players: Single player, plays offline
+Rating: 12+ (night-life themes)
+Engine: Unity
+Website: https://feich13studios.com/yesboss.html
+Google Play: https://play.google.com/store/apps/details?id=feich13.yesboss
+Press kit: https://feich13studios.com/presskit-yesboss.html
+Contact: feich13studios@gmail.com
+
+Short description
+----------------------------------------
+Yes Boss is a pay-once kebab shop tycoon for Android. Plan every shift, run the night live and grow from a burger van in a pub car park to a neon-lit chain across the UK. No ads, no in-app purchases.
+
+About the game
+----------------------------------------
+Yes Boss starts you off with a burger van in a pub car park and a long night ahead. Each day you plan the shift: spit size, prices, meal deals, stock and the rota, with the forecast warning you about football nights, gigs and payday Fridays.
+
+Then the night plays out live. Customers order at the counter, wait and collect at the pass. You jump on the till, break up fights, call taxis and send someone on a cash and carry run when the chips run out. One customer wants a single can; the next is buying for eight.
+
+Your staff have personalities: grill masters, night owls, hotheads and chatterboxes. Some are mates and some clash. Rivals fight back with price wars, poached staff, flyers on your street and fake reviews. See one off and a tougher challenger turns up.
+
+Grow from the van to a back-street shop, a high street site and a chain across nine UK cities, plus a festival pitch, a stadium van, a seaside kiosk and an airport unit. Franchise across the country, then sell up for legacy stars and start again somewhere new.
+
+Yes Boss is a one-off purchase with no ads, no in-app purchases and no energy timers, and it plays offline.
+
+Key features
+----------------------------------------
+- Plan every shift, then run the night live: till, pass, fights, taxis and stock runs
+- Varied orders, so a long queue isn't always a busy night
+- Named staff with traits, friendships and clashes
+- Scripted rivals: price wars, poaching, flyers and fake reviews
+- Nine UK cities, four special venues, franchising and a sell-up-and-go-again legacy loop
+- Relaxed, Standard and Tough difficulty, scenarios and a sandbox mode
+- Customisable boss and a neon palette you can change
+
+About Feich13 Studios
+----------------------------------------
+Feich13 Studios is a one-person independent studio in the UK, making simulation and management games for Android in the evenings and at weekends. Every game starts with a real system that's fun to push around: the meteorology behind LANDFALL, the economics of a lemonade stand in Main Squeeze, the 2am rush in Yes Boss and the English football pyramid in Sunday to Glory. Every Feich13 game is a single purchase, with no ads, no energy timers and no shops inside the game.
