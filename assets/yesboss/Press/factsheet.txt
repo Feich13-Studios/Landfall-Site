@@ -8,7 +8,7 @@ Price: 89p + tax (local pricing elsewhere)
 Model: Pay once: no ads, no in-app purchases
 Genre: Tycoon / management simulation
 Players: Single player, plays offline
-Rating: 12+ (night-life themes)
+Rating: PEGI 7 (mild violence)
 Engine: Unity
 Website: https://feich13studios.com/yesboss.html
 Google Play: https://play.google.com/store/apps/details?id=feich13.yesboss
